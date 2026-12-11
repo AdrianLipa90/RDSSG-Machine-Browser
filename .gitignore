@@ -1,0 +1,8 @@
+pnv-avx2-browser
+pnv-avx2-hotel
+pnv-avx2-extended
+donor_extended.S
+*.o
+*.bin
+core
+core.*

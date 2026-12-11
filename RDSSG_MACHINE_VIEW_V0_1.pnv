@@ -1,0 +1,15 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Candidate owner-supplied views, not an alternative state authority.
+# No implied execution of WHY/RECALL by SOURCE; actual admitted owner result required.
+OP CURRENT SOURCE state_memory.super_current
+OP QUERY SOURCE state_memory.query_result
+OP OBJECT SOURCE pncs.exact_content_ref
+OP OCCURRENCE SOURCE rdss.exact_occurrence_ref
+OP RELATIONS SOURCE pncs.ordered_typed_relations
+OP PAYLOAD SOURCE paux.exact_checkpoint_ref
+OP GEOMETRY SOURCE rdssg.source_geometry_ref
+OP FIELD SOURCE rdssg.complex_branch_readout
+OP VIEW COMPOSITION CURRENT QUERY OBJECT OCCURRENCE RELATIONS PAYLOAD GEOMETRY FIELD
+EMIT VIEW

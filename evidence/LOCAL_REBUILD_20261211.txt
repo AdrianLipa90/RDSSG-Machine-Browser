@@ -1,0 +1,13 @@
+Local rebuild: 2026-12-11
+Command: bash build_browser.sh <extracted-codec> <extracted-browser-v2>
+Scope: local x86-64 fixed-graph backend, synthetic/archived model inputs only.
+All 12 source checks and pinned donor assembly check: OK.
+ARCHIVED_V2_MATCH MODES=6 PLUS=(-0.039063629174936082,0.8197211130444596) MINUS=(0.78028851467729676,0.12767230780356062)
+FIELD_CHECKS=18 PASS NEGATIVE=8 PASS
+PASS: causal/replay=5 room/prefix=128 advance=2 negative=16
+NATIVE_HOTEL_FIXTURES=96/96 PASS; GRAPH_ASSERTIONS=384; TRANSITIONS=12288; NEGATIVE=12/12 PASS
+LOCAL_NATIVE_TESTS=32/32 PASS
+NATIVE_CODEC_LOCAL_TESTS=23/23 PASS
+Build/test exit: 0.
+Summary extracted from actual local rerun; not GitHub Actions output.
+No live runtime, semantic registry admission, network transport, durable memory write, or general interpreter validation.

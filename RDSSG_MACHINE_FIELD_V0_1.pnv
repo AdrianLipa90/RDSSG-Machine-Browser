@@ -1,0 +1,12 @@
+PNV 1
+EPISTEMIC CHYBA
+MODE READ_ONLY
+# Fixed native lowering of V2 field query. Source geometry is not a semantic ID.
+OP MODES SOURCE rdssg.source_modes
+OP COUNT SOURCE rdssg.active_modes
+OP POINT SOURCE query.xyz
+OP TIME SOURCE query.model_time
+OP ARGS COMPOSITION MODES COUNT POINT TIME
+OP PAIR TRANSFORM ARGS rdssg.v2_complex_branches
+EMIT PAIR
+EMIT COUNT
